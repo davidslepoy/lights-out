@@ -1,0 +1,17 @@
+# Ejecutables
+*.exe
+*.out
+*.app
+lights_out
+
+# Archivos objeto resultantes de la compilacion
+*.o
+*.obj
+
+# Configuraciones locales de Visual Studio Code
+.vscode/
+
+# Archivos temporales del sistema operativo
+thumbs.db
+Desktop.ini
+.DS_Store
